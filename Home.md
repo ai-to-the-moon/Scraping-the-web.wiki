@@ -1,0 +1,13 @@
+Welcome to the Scraping-the-web wiki!
+
+Sometimes you need to scrape data off of web pages if you're working on a serious data science project. 
+
+For example, let's say you're interested in tracking the headlines on yahoo news or some other website. You may just be doing it for fun to figure out what's trending, or you may just want to create yourself your own algorithm to track what's in the news. The problem is, you don't have time every day to read the headlines. You may have an hour on the weekend to read the headlines, but that would just cover the news then... you don't know what was trending earlier in the week. Creating a bot to scrape the web pages you're interested in is a great option for you in these cases :) 
+
+You also may have a more complicated question that you're trying to answer. Maybe you want to see how stock prices correlate to activity in the news. If you have one stock and one short time period in mind, that's easy to do manually over a day or so, but if you have multiple stocks and huge time periods in mind, that's much more difficult to do manually and may take weeks or too long to even bother with it. Creating a bot to scrape data from the web is a great option for you here too :) 
+
+There are multiple ways that you can scrape the web for data. I'm going to discuss methods for scraping data from web pages with R's Selenium package, but there are multiple different ways out there too (for example, Excel's VBA, python, or probably some free or paid versions of applications that you can quickly download on your computer). 
+
+Selenium is a really easy package to work with. The key thing is figuring out how the data is stored on the web pages in the html code. If you're unfamiliar with html, that's ok, because it should be fairly easy to figure out what the "wrapper" is that you're looking for. Plus, once you figure it out for a particular web page, you can just continue using that code so you don't have to dig into html again. Scraping the data with Selenium is basically you telling your algorithm which "wrapper" to look for, and your computer doing the rest! I like to have my results saved to a dataframe that I can then manipulate later. 
+
+One thing to watch out for here is that you need to pay attention to the terms and conditions of the website that you're pulling data from. Some websites don't want you to use bots to extract data. If they don't have an API to pull the data, you'll have to get the data manually, or perhaps ask their support team for an export of the data. 
